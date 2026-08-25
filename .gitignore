@@ -1,0 +1,83 @@
+# ROS/colcon build outputs
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Training outputs
+sb3_logs/
+sb3_models/
+ray_results/
+curriculum_logs/
+orca_logs/
+test_results/
+benchmark_results/
+baseline_logs/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Models
+*.pt
+*.pth
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Data
+*.bag
+*.png
+*.jpg
+
+# Claude
+.claude/
+.codex/
+.agents/
+
+# Diagnosis output data
+
+# Large diagnosis data files (cannot push >10MB files due to network timeout)
+diagnosis_output_20260701_221250/
+diagnosis_new.jsonl
+# Large files
+miniconda.sh
+
+# Training outputs
+ray_results/
+train_logs/
+curriculum_logs/
+option_test_results/
+
+# Training logs
+*.log
+*_log.txt
+test_log*.txt
+model_debug.txt
+nohup.out
+
+# Experiment data
+*.npz
+*.jsonl
+*.csv
+
+# LaTeX temporary files
+TII/*.pdf
+TII/*.aux
+TII/*.bbl
+TII/*.blg
+TII/*.fdb_latexmk
+TII/*.fls
+# Archive backup
+.archive/
