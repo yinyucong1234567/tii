@@ -1,0 +1,2 @@
+cell,run_id,dispatch,formal_calls,sim_duration_s,termination_reason,contact_coverage,evidence_path
+occupy/slow_yield,occupy_prefix_batch_001,completed,1,15.6,branch_limit_reached,full,occupy/slow_yield

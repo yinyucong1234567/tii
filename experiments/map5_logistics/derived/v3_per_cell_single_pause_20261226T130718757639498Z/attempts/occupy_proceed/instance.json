@@ -1,0 +1,16 @@
+{
+  "domain": 213,
+  "port": 11893,
+  "seed": 0,
+  "gz_pid": 139641,
+  "launcher_pid": 139680,
+  "world": "/workspace/TII-RADIUS/experiments/map5_logistics/derived/freeze_prefix_collection_20261226T0139Z/gazebo/intersection_20hz.world",
+  "world_sha256": "07defbfa17edc1b6ea5e8ead062acbb0febf4e4c80d7fc8a7187adf1f08cb8dd",
+  "launch_sha256": "f27e8252c4f884d0fbbfa2e85f76722722e6e9f9e099fb4f20331bf3224e9507",
+  "spawn_sha256": "8156aca3661f6da0a9aced86eadbc87bb53a6924dc803913f6e1afc585f90cb6",
+  "controller_source_hashes": {
+    "gated_paired_runner": "c7766f738046d68531ad54834eb39ceae64c5076480a11c86d6f4b108c4c46ae",
+    "paired_trial_runner": "df69a113ea88c01315a1a46562524c8edd79ebf2a77b8f48091f00cf4b6c8cc7",
+    "pilot": "1578154513980e632455f665dc059f620a4bb57a277e445fcd9892593c60d065"
+  }
+}

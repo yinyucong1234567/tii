@@ -1,0 +1,15 @@
+{
+  "status": "depart",
+  "reason": "single_southbound_track_from_north",
+  "selected_track": 9,
+  "competing_tracks": [],
+  "n_tracks": 12,
+  "thresholds": {
+    "STATIC_SPEED_MAX": 0.05,
+    "MIN_STATIC_FRAMES": 5,
+    "DEPART_DISP_MIN": 0.5,
+    "MAX_GAP_STEPS": 12,
+    "MIN_FRAMES": 3
+  },
+  "config_source": "prereg_three_car_C_conditions_20261222/v3_observer_fixed/prereg_config.json"
+}

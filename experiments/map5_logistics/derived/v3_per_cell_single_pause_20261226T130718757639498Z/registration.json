@@ -1,0 +1,227 @@
+{
+  "cells": [
+    {
+      "id": "occupy/proceed",
+      "c_condition": "occupy",
+      "template": "proceed",
+      "c_expected_at_y2": "stop",
+      "freeze_t_s": null,
+      "branch_limit_s": 15.6,
+      "decisive_event": "C stops at y=+2",
+      "in_window": true,
+      "run_id": "occupy_prefix_batch_001",
+      "snapshot_path": "batch_20261226_exec/runs/occupy_prefix_batch_001/freeze_snapshot.json",
+      "snapshot_sha256": "8739dec6ad126339dbeeede21cb57109b1b492951dee6dd9c4e1ac795815c8e3",
+      "target": {
+        "A": {
+          "x": 6.938530769802731e-05,
+          "y": -0.49250655784153013,
+          "yaw": 1.5707812919184923,
+          "vx": 3.3076161737444755e-06,
+          "vy": 0.219996233060764,
+          "w": 6.836047882384065e-08
+        },
+        "B": {
+          "x": -0.49756679607333437,
+          "y": -8.059267386537351e-05,
+          "yaw": -1.885183473389059e-05,
+          "vx": 0.21999018569310644,
+          "vy": -4.147218624255641e-06,
+          "w": -2.06785248497452e-07
+        },
+        "C": {
+          "x": -4.702207611153687e-05,
+          "y": 1.9740039396750433,
+          "yaw": -1.5707886566559965,
+          "vx": -3.506671897692095e-11,
+          "vy": 4.571849275881049e-06,
+          "w": -3.0483758983350383e-07
+        }
+      }
+    },
+    {
+      "id": "occupy/slow_yield",
+      "c_condition": "occupy",
+      "template": "slow_yield",
+      "c_expected_at_y2": "stop",
+      "freeze_t_s": null,
+      "branch_limit_s": 15.6,
+      "decisive_event": "A/B strict clearance vs C occupancy",
+      "in_window": false,
+      "run_id": "occupy_prefix_batch_001",
+      "snapshot_path": "batch_20261226_exec/runs/occupy_prefix_batch_001/freeze_snapshot.json",
+      "snapshot_sha256": "8739dec6ad126339dbeeede21cb57109b1b492951dee6dd9c4e1ac795815c8e3",
+      "target": {
+        "A": {
+          "x": 6.938530769802731e-05,
+          "y": -0.49250655784153013,
+          "yaw": 1.5707812919184923,
+          "vx": 3.3076161737444755e-06,
+          "vy": 0.219996233060764,
+          "w": 6.836047882384065e-08
+        },
+        "B": {
+          "x": -0.49756679607333437,
+          "y": -8.059267386537351e-05,
+          "yaw": -1.885183473389059e-05,
+          "vx": 0.21999018569310644,
+          "vy": -4.147218624255641e-06,
+          "w": -2.06785248497452e-07
+        },
+        "C": {
+          "x": -4.702207611153687e-05,
+          "y": 1.9740039396750433,
+          "yaw": -1.5707886566559965,
+          "vx": -3.506671897692095e-11,
+          "vy": 4.571849275881049e-06,
+          "w": -3.0483758983350383e-07
+        }
+      }
+    },
+    {
+      "id": "depart/proceed",
+      "c_condition": "depart",
+      "template": "proceed",
+      "c_expected_at_y2": "continue_south",
+      "freeze_t_s": null,
+      "branch_limit_s": 15.6,
+      "decisive_event": "C passes y=+2",
+      "in_window": true,
+      "run_id": "depart_prefix_batch_001",
+      "snapshot_path": "batch_20261226_exec/runs/depart_prefix_batch_001/freeze_snapshot.json",
+      "snapshot_sha256": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+      "target": {
+        "A": {
+          "x": 6.922390819011583e-05,
+          "y": -0.4997665764194128,
+          "yaw": 1.5707812802236871,
+          "vx": 3.3101336905580718e-06,
+          "vy": 0.21999255805335272,
+          "w": -6.576972818060125e-08
+        },
+        "B": {
+          "x": -0.504386811657905,
+          "y": -8.041327403314895e-05,
+          "yaw": -1.8847761633722447e-05,
+          "vx": 0.21999156710514756,
+          "vy": -4.1463486187178574e-06,
+          "w": -8.755214063934403e-07
+        },
+        "C": {
+          "x": -9.123575097820222e-05,
+          "y": 0.5059267274833906,
+          "yaw": -1.5708188018404918,
+          "vx": -4.944431516448094e-06,
+          "vy": -0.21999650655522038,
+          "w": -3.2322554285931873e-07
+        }
+      }
+    },
+    {
+      "id": "depart/slow_yield",
+      "c_condition": "depart",
+      "template": "slow_yield",
+      "c_expected_at_y2": "continue_south",
+      "freeze_t_s": null,
+      "branch_limit_s": 15.6,
+      "decisive_event": "A/B strict clearance",
+      "in_window": false,
+      "run_id": "depart_prefix_batch_001",
+      "snapshot_path": "batch_20261226_exec/runs/depart_prefix_batch_001/freeze_snapshot.json",
+      "snapshot_sha256": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+      "target": {
+        "A": {
+          "x": 6.922390819011583e-05,
+          "y": -0.4997665764194128,
+          "yaw": 1.5707812802236871,
+          "vx": 3.3101336905580718e-06,
+          "vy": 0.21999255805335272,
+          "w": -6.576972818060125e-08
+        },
+        "B": {
+          "x": -0.504386811657905,
+          "y": -8.041327403314895e-05,
+          "yaw": -1.8847761633722447e-05,
+          "vx": 0.21999156710514756,
+          "vy": -4.1463486187178574e-06,
+          "w": -8.755214063934403e-07
+        },
+        "C": {
+          "x": -9.123575097820222e-05,
+          "y": 0.5059267274833906,
+          "yaw": -1.5708188018404918,
+          "vx": -4.944431516448094e-06,
+          "vy": -0.21999650655522038,
+          "w": -3.2322554285931873e-07
+        }
+      }
+    }
+  ],
+  "source_hashes": {
+    "v3_four_cell_trial_package_20261224/four_cell_manifest.json": "407c75edc2134cf604115bd713110f6155807436d19c511822a931d643a2a891",
+    "c_state_dev_calib_20261225T1515Z/results/acceptance.json": "cad3c8afb7c4c03db31813fe45d67741ed0ab6de0d159ac004e5f26faa148917",
+    "batch_20261226_offline/gate2_run/gate2_record.json": "212961c479750c9477defca0bda445970935bcc43f7e8d836ec8e2a69378f604",
+    "batch_20261226_offline/four_cell_dispatch.csv": "64ef2fb8678b7e58f2f99a900dae60fc5f97e681f72813b5c4bf055022a618aa",
+    "batch_20261226_exec/runs/occupy_prefix_batch_001/freeze_snapshot.json": "8739dec6ad126339dbeeede21cb57109b1b492951dee6dd9c4e1ac795815c8e3",
+    "batch_20261226_exec/runs/occupy_prefix_batch_001/collection_meta.json": "fce3b9efe621d0a098af72df0c365653df5ca7ac58525d3471bc24c5cddaa99c",
+    "batch_20261226_exec/runs/occupy_prefix_batch_001/raw_callbacks/realtime_callbacks.json": "c81f6a14af7436c541b67de7031cc69742d3d7cb3482ed06a77eaa4352df397c",
+    "batch_20261226_offline/occupy_prefix_batch_001/recompute_result.json": "aea24d594e4dd9ddbfd3deaceb6aba933c31d99459da15b1cc353a4d9b173bca",
+    "batch_20261226_exec/runs/occupy_prefix_batch_002/freeze_snapshot.json": "4e7a38e37b8d9fcb5adcb48f4404cffe32d0f7618217acc8f83ffc97a3168f48",
+    "batch_20261226_exec/runs/occupy_prefix_batch_002/collection_meta.json": "69ff9aa83da12b55fc9730b034fddc7c105e04c2d7efa59421c2ba1b7066f4c2",
+    "batch_20261226_exec/runs/occupy_prefix_batch_002/raw_callbacks/realtime_callbacks.json": "f3abac4da00cdce9a47e0eb95cbc1b2619a48a1cea7edddbf0ca8f716e007f9a",
+    "batch_20261226_offline/occupy_prefix_batch_002/recompute_result.json": "4511ba475208b34a6402148840780e89be19a9d2a9e5c02e4d3d7cb4a5aa2aba",
+    "batch_20261226_exec/runs/depart_prefix_batch_001/freeze_snapshot.json": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+    "batch_20261226_exec/runs/depart_prefix_batch_001/collection_meta.json": "ed6187bdaf6ed4ed7427fa8cf27ae2732ffa82a3a95669e671f340e37e9e92c2",
+    "batch_20261226_exec/runs/depart_prefix_batch_001/raw_callbacks/realtime_callbacks.json": "627d783dc215cf0cb661063a85efa71884db47af88ce0631d3e1b361c3ec3e4c",
+    "batch_20261226_offline/depart_prefix_batch_001/recompute_result.json": "605bf0b145e4a4226813e84b64ea6396e252be1e6841e7eece08020d5f6dd886",
+    "batch_20261226_exec/runs/depart_prefix_batch_002/freeze_snapshot.json": "704e6c0b1f7ca8aa4fb928271031fb1b03018fe93f15e2b63edab5f6c03a6683",
+    "batch_20261226_exec/runs/depart_prefix_batch_002/collection_meta.json": "f289187b23c7df9f21d25b2fb1e3796d46ef220eec12d1680d4390aa096acb8b",
+    "batch_20261226_exec/runs/depart_prefix_batch_002/raw_callbacks/realtime_callbacks.json": "a74909cf6777e8bdf6106c66240bfbc24872a6a1dce35200d2f1573e1c7c1aee",
+    "batch_20261226_offline/depart_prefix_batch_002/recompute_result.json": "795e444fe8d9b95713bbf5f273d49b90e00a5728de903f43bba3df5a16ccc9c2"
+  },
+  "gate1": "pass",
+  "archived_gate2": "pass",
+  "a_local_identification": "unknown",
+  "seed": 0,
+  "domain": 213,
+  "port": 11893,
+  "scene_sha256": "07defbfa17edc1b6ea5e8ead062acbb0febf4e4c80d7fc8a7187adf1f08cb8dd",
+  "launch_sha256": "f27e8252c4f884d0fbbfa2e85f76722722e6e9f9e099fb4f20331bf3224e9507",
+  "scoring_sources": {
+    "paired_template_scorer.py": "16a5eac219ad8bd083327d3cab8cb6d8e8e48ea0431b04462cb5f51e24e8f93c",
+    "credit_label_constructor.py": "ee82a357d74c717677e18d08b1a6a0508882086715638853a36a1427b4d60b41"
+  },
+  "lifecycle": "One fresh world per cell, manifest order. A failed live Gate2 is retained and skips that cell. No re-entry after a formal branch call. Check isolation both before launch and after cleanup.",
+  "first_step": "Sample stamped per-robot world truth during the first uninterrupted 100 ms advance. Use the original contact stop and 15.6 s budget; preserve all bumper messages. Compare any first-step report with the last live Gate2 probe.",
+  "scoring": "Within each C condition, verify shared snapshot and restored state; use the existing paired scorer and credit label constructor with strict re-entry-aware A/B clearance and contact coverage.",
+  "historical_counts": {
+    "prior_v3_real_entries": 8,
+    "previous_engineering_entries": 3,
+    "previous_independent_per_cell_entries": 1,
+    "prior_gate2_engineering_probes": 12
+  },
+  "gate2_version": "v3_gate2_single_pause_1",
+  "placement_tolerances": {
+    "position_m": 0.05,
+    "yaw_rad": 0.05,
+    "linear_speed_mps": 0.02,
+    "angular_speed_radps": 0.02
+  },
+  "tolerance_source": "gated_paired_runner.START_TOLERANCES; position and twist use 3-D norms; the yaw angular bound is applied to full quaternion separation",
+  "collection_hashes": {
+    "formal_cells.py": "50662d02a32df4a36ac00121c3ec1249e3a8b93e2db728a701d21a0a49a440a5",
+    "formal_gate2.py": "671ccdbded10af948922da832ff5efe321c6fe9989903d3006762fc2851dc2fa",
+    "probe_evidence.py": "6373ce661b24c06033af46337b8156f55a18278cbd5066bb6203958cddc91ba9",
+    "isolated_cells.py": "23ac99b89030ae3ad9705ea78e0b39fa6688f76a208c31fd154b30b5a7582bbf",
+    "run.py": "def4b16e923d89d4c7d1fb99b9c4a41400ba3617d2251ba58d10ab6033a0578b",
+    "gazebo_io.py": "ece76c7e5f872a555e24129fd92a7e4c588d1d595ef27666773049c4994fdcdf",
+    "first_step.py": "acc5fb74ab976aebb83475c29f8864d7940cc6cda010ebf7e3b98792b449787c",
+    "execution.py": "103def91cb0e6eaafc2f5da50eff6f95a9849d67911c3563790527ed019feda3",
+    "protocol.py": "4a82b18e92fa6cfbf31f1629e39045be7d77467f9bfd1b3728c43c25305578aa",
+    "run_ssh.sh": "2db796375f86266e3cc6129fc668b62db5bc4a819ac25d8e46bd8445b772ef55",
+    "gated_paired_runner.py": "c7766f738046d68531ad54834eb39ceae64c5076480a11c86d6f4b108c4c46ae",
+    "paired_trial_runner.py": "df69a113ea88c01315a1a46562524c8edd79ebf2a77b8f48091f00cf4b6c8cc7",
+    "pilot.py": "1578154513980e632455f665dc059f620a4bb57a277e445fcd9892593c60d065"
+  },
+  "gate2_setup": "Pause once for three writes and three same-stamp readbacks. Publish the first drive command before resuming. Only exact current body names and current receive/simulation window can identify the target pair."
+}

@@ -1,0 +1,3 @@
+condition,shared_start,missing_templates,proceed_strict,slow_yield_strict,scorer_verdict,label,winner,reason
+occupy,True,[],False,True,decided,undecidable,,no_strict_clearance
+depart,True,[],False,False,undecidable,undecidable,,no_strict_clearance

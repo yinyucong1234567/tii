@@ -1,0 +1,13 @@
+cell,pair,passed,reason,duration_sim_s,requested_start_x_m,first_command_sample_x_m,last_command_sample_x_m,command_steps,identified_entries,source
+occupy/proceed,A–B,True,identified_target_pair_contact,8.7,-0.55,-0.5493244947747059,-0.37736578411593513,80,45,attempts/occupy_proceed/live_gate2.json
+occupy/proceed,A–C,True,identified_target_pair_contact,8.8,-0.55,-0.5484648875651521,-0.3749077823520091,80,151,attempts/occupy_proceed/live_gate2.json
+occupy/proceed,B–C,True,identified_target_pair_contact,8.8,-0.55,-0.5486452344917222,-0.3753477286141309,53,160,attempts/occupy_proceed/live_gate2.json
+occupy/slow_yield,A–B,True,identified_target_pair_contact,8.7,-0.55,-0.5487649285266863,-0.3768208888304871,80,46,attempts/occupy_slow_yield/live_gate2.json
+occupy/slow_yield,A–C,True,identified_target_pair_contact,8.8,-0.55,-0.5484890720273637,-0.374920529278969,80,152,attempts/occupy_slow_yield/live_gate2.json
+occupy/slow_yield,B–C,True,identified_target_pair_contact,8.8,-0.55,-0.5486452270406411,-0.3755070434298764,53,165,attempts/occupy_slow_yield/live_gate2.json
+depart/proceed,A–B,True,identified_target_pair_contact,8.8,-0.55,-0.5500000032907135,-0.3766267201391811,81,52,attempts/depart_proceed/live_gate2.json
+depart/proceed,A–C,True,identified_target_pair_contact,8.7,-0.55,-0.5486676706184129,-0.37665366503410985,79,56,attempts/depart_proceed/live_gate2.json
+depart/proceed,B–C,True,identified_target_pair_contact,8.8,-0.55,-0.548645232157796,-0.37522050799335543,53,138,attempts/depart_proceed/live_gate2.json
+depart/slow_yield,A–B,True,identified_target_pair_contact,8.7,-0.55,-0.5493245074685801,-0.3773663090259425,80,32,attempts/depart_slow_yield/live_gate2.json
+depart/slow_yield,A–C,True,identified_target_pair_contact,8.7,-0.55,-0.5481257540385553,-0.3761074850728692,80,56,attempts/depart_slow_yield/live_gate2.json
+depart/slow_yield,B–C,True,identified_target_pair_contact,8.7,-0.55,-0.5466049333548502,-0.37661836827592216,52,56,attempts/depart_slow_yield/live_gate2.json

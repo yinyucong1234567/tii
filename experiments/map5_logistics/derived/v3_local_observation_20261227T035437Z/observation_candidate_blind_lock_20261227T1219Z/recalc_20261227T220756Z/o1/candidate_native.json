@@ -1,0 +1,15 @@
+{
+  "status": "occupy",
+  "reason": "single_static_track_in_occupy_zone",
+  "selected_track": 11,
+  "competing_tracks": [],
+  "n_tracks": 12,
+  "thresholds": {
+    "STATIC_SPEED_MAX": 0.05,
+    "MIN_STATIC_FRAMES": 5,
+    "DEPART_DISP_MIN": 0.5,
+    "MAX_GAP_STEPS": 12,
+    "MIN_FRAMES": 3
+  },
+  "config_source": "prereg_three_car_C_conditions_20261222/v3_observer_fixed/prereg_config.json"
+}

@@ -1,0 +1,100 @@
+{
+  "status": "prefix_collected",
+  "crossing": {
+    "previous": {
+      "seq": 443,
+      "recv_monotonic": 1419632.599200415,
+      "header": {
+        "stamp": {
+          "sec": 293,
+          "nanosec": 523000000
+        },
+        "frame_id": "tb3_0/odom"
+      },
+      "y": -0.506094683386565
+    },
+    "current": {
+      "seq": 444,
+      "recv_monotonic": 1419632.633188925,
+      "header": {
+        "stamp": {
+          "sec": 293,
+          "nanosec": 557000000
+        },
+        "frame_id": "tb3_0/odom"
+      },
+      "y": -0.49861468298117056
+    },
+    "latest_received_clock": {
+      "sec": 293,
+      "nanosec": 500000000
+    }
+  },
+  "cutoff": {
+    "seq": 78,
+    "stamp": {
+      "sec": 293,
+      "nanosec": 753000000
+    },
+    "recv_monotonic": 1419632.829446422,
+    "tf_ok": true,
+    "valid": true,
+    "clock": {
+      "sec": 293,
+      "nanosec": 700000000
+    }
+  },
+  "last_eligible_scan": {
+    "seq": 78,
+    "stamp": {
+      "sec": 293,
+      "nanosec": 753000000
+    },
+    "recv_monotonic": 1419632.829446422,
+    "tf_ok": true,
+    "valid": true,
+    "odom": {
+      "seq": 449,
+      "recv_monotonic": 1419632.803419172,
+      "header": {
+        "stamp": {
+          "sec": 293,
+          "nanosec": 727000000
+        },
+        "frame_id": "tb3_0/odom"
+      },
+      "y": -0.4612145877532193
+    }
+  },
+  "last_scan": {
+    "seq": 78,
+    "stamp": {
+      "sec": 293,
+      "nanosec": 753000000
+    },
+    "recv_monotonic": 1419632.829446422,
+    "tf_ok": true,
+    "valid": true
+  },
+  "scans": 78,
+  "prefix_frames": 72,
+  "first_degraded_prefix_seq": null,
+  "bumper_counts": {
+    "tb3_0": 1498,
+    "tb3_1": 1497,
+    "tb3_2": 1497
+  },
+  "models_seen": [
+    "tb3_0",
+    "tb3_1",
+    "tb3_2"
+  ],
+  "odom_counts": {
+    "tb3_0": 449,
+    "tb3_1": 449,
+    "tb3_2": 448
+  },
+  "nonzero_commands": 671,
+  "formal_template_calls": 0,
+  "autonomous_selection": "not_executed"
+}

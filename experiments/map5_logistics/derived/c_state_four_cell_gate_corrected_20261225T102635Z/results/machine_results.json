@@ -1,0 +1,481 @@
+{
+  "calibration": {
+    "capture_id": "c_state_dev_20261224T1515Z",
+    "synthetic": false,
+    "rules": {
+      "south_disp_min": 0.5,
+      "still_range_tol": 1e-05,
+      "min_cover_s": 30.0,
+      "max_gap_s": 0.1,
+      "lateral_tol_m": 0.05,
+      "stop_speed_mps": 0.02,
+      "min_stopped_s": 1.0,
+      "zone_half_width_m": 0.05
+    },
+    "still": {
+      "pose_label": "translation_still",
+      "geometry_only": "translation_still",
+      "odom_validation": "pass",
+      "observed_condition": "unknown",
+      "condition_pose_only": "unknown",
+      "pose_count": 698,
+      "odom_count": 1027,
+      "cover_s": 34.92834120686166,
+      "max_pose_gap_s": 0.06918541295453906,
+      "max_odom_gap_s": 0.04996140603907406,
+      "delta_y_m": -4.7732591617055675e-06,
+      "lateral_span_m": 6.1558481894152806e-06,
+      "position_range_m": 7.798502690850763e-06,
+      "terminal_still_s": null,
+      "abs_odom_lin_range_mps": [
+        2.5347229989113086e-06,
+        1.0715172767492727e-05
+      ],
+      "odom_angular_range_rad_s": [
+        -7.945819024897148e-07,
+        2.632565500280465e-07
+      ],
+      "pose_reasons": [],
+      "odom_reasons": [],
+      "last_pose": [
+        36.985122008947656,
+        -5.294743115419727,
+        -3.3383152591103085,
+        -2.4710111234273042
+      ]
+    },
+    "south": {
+      "pose_label": "unclassified",
+      "geometry_only": "mixed_or_transition",
+      "odom_validation": "unknown",
+      "observed_condition": "unknown",
+      "condition_pose_only": "unknown",
+      "pose_count": 200,
+      "odom_count": 294,
+      "cover_s": 9.95381963904947,
+      "max_pose_gap_s": 0.05469904001802206,
+      "max_odom_gap_s": 0.03966565802693367,
+      "delta_y_m": 1.2630655680569731,
+      "lateral_span_m": 0.7632317767905361,
+      "position_range_m": 1.5561332773222922,
+      "terminal_still_s": null,
+      "abs_odom_lin_range_mps": [
+        0.00513958281751664,
+        0.3583452879310429
+      ],
+      "odom_angular_range_rad_s": [
+        -0.8085745992902827,
+        1.8032218687125896
+      ],
+      "pose_reasons": [
+        "short_pose_coverage"
+      ],
+      "odom_reasons": [],
+      "last_pose": [
+        48.58922912995331,
+        -4.581632087237465,
+        -2.075278893052512,
+        0.7760036285638756
+      ]
+    }
+  },
+  "cases": {
+    "occupy": {
+      "capture_id": "c_state_occupy_20261225T0746Z",
+      "raw_input": "c_state_longwindow_20261225T0746Z/runs/c_state_occupy_20261225T0746Z/raw_callbacks/realtime_callbacks.json",
+      "window": "first_C_pose_to_last_C_pose",
+      "receive_bounds_absolute": [
+        1225563.712692158,
+        1225603.866096127
+      ],
+      "receive_origin": 1225563.712692158,
+      "capture_preflight": "unknown",
+      "report_precedes_capture": false,
+      "gate_returns": {
+        "run_gate1": [
+          {
+            "status": "fail",
+            "checks": {
+              "independent_calibration": "unverified_calibration_values",
+              "preflight": "unknown",
+              "prefix_repeatability": "unknown",
+              "frozen_ab_start": "unknown",
+              "observed_at_y2": "pass",
+              "contact_instrument": "unknown"
+            }
+          }
+        ],
+        "run_gate2": [
+          {
+            "status": "unknown"
+          }
+        ]
+      },
+      "dispatch": {
+        "status": "skipped",
+        "branch_call_count": 0,
+        "skipped_reason": "gate_blocked:gate1=fail,gate2=unknown"
+      },
+      "executor_calls": [],
+      "formal_samples_added": 0,
+      "axes": {
+        "event_bounds_mono_s": [
+          0.0,
+          40.153403969015926
+        ],
+        "source_clock_bounds_s": [
+          262.3,
+          302.3
+        ],
+        "first_clock_after_start": true,
+        "receive": {
+          "pose_label": "unclassified",
+          "geometry_only": "mixed_or_transition",
+          "odom_validation": "unknown",
+          "observed_condition": "occupy",
+          "condition_pose_only": "occupy",
+          "pose_count": 803,
+          "odom_count": 1179,
+          "cover_s": 40.153403969015926,
+          "max_pose_gap_s": 0.061757247895002365,
+          "max_odom_gap_s": 0.04447506694123149,
+          "delta_y_m": -0.4712600309372572,
+          "lateral_span_m": 3.8065285163924045e-06,
+          "position_range_m": 0.4712600309526305,
+          "terminal_still_s": 31.578589307144284,
+          "abs_odom_lin_range_mps": [
+            8.286422520613808e-08,
+            0.22086844308192669
+          ],
+          "odom_angular_range_rad_s": [
+            -8.699127497263674e-05,
+            6.427825284078268e-05
+          ],
+          "pose_reasons": [],
+          "odom_reasons": [],
+          "last_pose": [
+            40.153403969015926,
+            -5.700001486684105,
+            2.0286232568938076,
+            -1.5707564680052022
+          ]
+        },
+        "sim_raw": {
+          "pose_label": "unclassified",
+          "geometry_only": "mixed_or_transition",
+          "odom_validation": "unknown",
+          "observed_condition": "unknown",
+          "condition_pose_only": "unknown",
+          "pose_count": 401,
+          "odom_count": 1177,
+          "cover_s": 40.0,
+          "max_pose_gap_s": 0.10000000000002274,
+          "max_odom_gap_s": 0.03400000000004866,
+          "delta_y_m": -0.4712600120962884,
+          "lateral_span_m": 3.8065285163924045e-06,
+          "position_range_m": 0.47126001211166174,
+          "terminal_still_s": null,
+          "abs_odom_lin_range_mps": [
+            8.286422520613808e-08,
+            0.22086844308192669
+          ],
+          "odom_angular_range_rad_s": [
+            -8.699127497263674e-05,
+            6.427825284078268e-05
+          ],
+          "pose_reasons": [
+            "conflicting_samples_at_paused_clock"
+          ],
+          "odom_reasons": [],
+          "last_pose": [
+            302.3,
+            -5.700001488212606,
+            2.028623260392695,
+            -1.570756480453403
+          ]
+        },
+        "sim_first_per_stamp": {
+          "pose_label": "unclassified",
+          "geometry_only": "mixed_or_transition",
+          "odom_validation": "unknown",
+          "observed_condition": "occupy",
+          "condition_pose_only": "occupy",
+          "pose_count": 401,
+          "odom_count": 1177,
+          "cover_s": 40.0,
+          "max_pose_gap_s": 0.10000000000002274,
+          "max_odom_gap_s": 0.03400000000004866,
+          "delta_y_m": -0.4712600120962884,
+          "lateral_span_m": 3.8065285163924045e-06,
+          "position_range_m": 0.47126001211166174,
+          "terminal_still_s": 31.5,
+          "abs_odom_lin_range_mps": [
+            8.286422520613808e-08,
+            0.22086844308192669
+          ],
+          "odom_angular_range_rad_s": [
+            -8.699127497263674e-05,
+            6.427825284078268e-05
+          ],
+          "pose_reasons": [],
+          "odom_reasons": [],
+          "last_pose": [
+            302.3,
+            -5.700001488212606,
+            2.028623260392695,
+            -1.570756480453403
+          ]
+        },
+        "same_or_increasing_y_steps": 266,
+        "first_non_decreasing_step_end_s": 0.25823866901919246,
+        "max_north_increment_m": 5.373832398181122e-06
+      },
+      "archived_adapter_source_label": "T06"
+    },
+    "depart": {
+      "capture_id": "c_state_depart_holdout_20261225T0921Z",
+      "raw_input": "c_state_depart_holdout_20261225T0921Z/runs/c_state_depart_holdout_20261225T0921Z/raw_callbacks/realtime_callbacks.json",
+      "window": "settle_end_to_stop_deadline",
+      "receive_bounds_absolute": [
+        1231552.407017985,
+        1231586.839696243
+      ],
+      "receive_origin": 1231549.388611976,
+      "capture_preflight": "pass",
+      "report_precedes_capture": true,
+      "gate_returns": {
+        "run_gate1": [
+          {
+            "status": "fail",
+            "checks": {
+              "independent_calibration": "unverified_calibration_values",
+              "preflight": "pass",
+              "prefix_repeatability": "unknown",
+              "frozen_ab_start": "unknown",
+              "observed_at_y2": "pass",
+              "contact_instrument": "unknown"
+            }
+          }
+        ],
+        "run_gate2": [
+          {
+            "status": "unknown"
+          }
+        ]
+      },
+      "dispatch": {
+        "status": "skipped",
+        "branch_call_count": 0,
+        "skipped_reason": "gate_blocked:gate1=fail,gate2=unknown"
+      },
+      "executor_calls": [],
+      "formal_samples_added": 0,
+      "axes": {
+        "event_bounds_mono_s": [
+          3.018406008835882,
+          37.45108426688239
+        ],
+        "source_clock_bounds_s": [
+          595.1,
+          629.6
+        ],
+        "first_clock_after_start": false,
+        "receive": {
+          "pose_label": "stable_south",
+          "geometry_only": "stable_south",
+          "odom_validation": "fail",
+          "observed_condition": "depart",
+          "condition_pose_only": "depart",
+          "pose_count": 689,
+          "odom_count": 1012,
+          "cover_s": 34.43150312383659,
+          "max_pose_gap_s": 0.05458913999609649,
+          "max_odom_gap_s": 0.038940415950492024,
+          "delta_y_m": -7.5429554102385055,
+          "lateral_span_m": 6.0610146726425285e-05,
+          "position_range_m": 7.5429554104820165,
+          "terminal_still_s": null,
+          "abs_odom_lin_range_mps": [
+            7.793005964833968e-06,
+            0.22057621808526875
+          ],
+          "odom_angular_range_rad_s": [
+            -8.965478000573357e-05,
+            5.9372826921828755e-05
+          ],
+          "pose_reasons": [],
+          "odom_reasons": [],
+          "last_pose": [
+            37.45108426688239,
+            -5.699944714420996,
+            -5.043085920400116,
+            -1.5707795279095564
+          ]
+        },
+        "sim_raw": {
+          "pose_label": "unclassified",
+          "geometry_only": "stable_south",
+          "odom_validation": "unknown",
+          "observed_condition": "unknown",
+          "condition_pose_only": "unknown",
+          "pose_count": 345,
+          "odom_count": 1012,
+          "cover_s": 34.39999999999998,
+          "max_pose_gap_s": 0.10000000000002274,
+          "max_odom_gap_s": 0.0340000000001055,
+          "delta_y_m": -7.5429554102385055,
+          "lateral_span_m": 6.0610146726425285e-05,
+          "position_range_m": 7.5429554104820165,
+          "terminal_still_s": null,
+          "abs_odom_lin_range_mps": [
+            7.793005964833968e-06,
+            0.22057621808526875
+          ],
+          "odom_angular_range_rad_s": [
+            -8.965478000573357e-05,
+            5.9372826921828755e-05
+          ],
+          "pose_reasons": [
+            "conflicting_samples_at_paused_clock"
+          ],
+          "odom_reasons": [
+            "window_edge_gap"
+          ],
+          "last_pose": [
+            629.6,
+            -5.699944714420996,
+            -5.043085920400116,
+            -1.5707795279095564
+          ]
+        },
+        "sim_first_per_stamp": {
+          "pose_label": "stable_south",
+          "geometry_only": "stable_south",
+          "odom_validation": "unknown",
+          "observed_condition": "unknown",
+          "condition_pose_only": "depart",
+          "pose_count": 345,
+          "odom_count": 1012,
+          "cover_s": 34.39999999999998,
+          "max_pose_gap_s": 0.10000000000002274,
+          "max_odom_gap_s": 0.0340000000001055,
+          "delta_y_m": -7.5429554102385055,
+          "lateral_span_m": 6.0610146726425285e-05,
+          "position_range_m": 7.5429554104820165,
+          "terminal_still_s": null,
+          "abs_odom_lin_range_mps": [
+            7.793005964833968e-06,
+            0.22057621808526875
+          ],
+          "odom_angular_range_rad_s": [
+            -8.965478000573357e-05,
+            5.9372826921828755e-05
+          ],
+          "pose_reasons": [],
+          "odom_reasons": [
+            "window_edge_gap"
+          ],
+          "last_pose": [
+            629.6,
+            -5.699944714420996,
+            -5.043085920400116,
+            -1.5707795279095564
+          ]
+        },
+        "same_or_increasing_y_steps": 0,
+        "first_non_decreasing_step_end_s": null,
+        "max_north_increment_m": 0.0
+      },
+      "archived_adapter_source_label": "T06",
+      "sim_left_odom_gap_s": 0.12000000000000455
+    }
+  },
+  "matrix": [
+    {
+      "cell_id": "occupy/proceed",
+      "capture_id": "c_state_occupy_20261225T0746Z",
+      "axis": "receive_monotonic",
+      "observed_condition": "occupy",
+      "observed_at_y2": "pass",
+      "independent_calibration": "unverified_calibration_values",
+      "preflight": "unknown",
+      "prefix_repeatability": "unknown",
+      "frozen_ab_start": "unknown",
+      "contact_instrument": "unknown",
+      "gate1": "fail",
+      "gate2_reached": true,
+      "gate2": "unknown",
+      "dispatch": "skipped",
+      "executor_calls": 0
+    },
+    {
+      "cell_id": "occupy/slow_yield",
+      "capture_id": "c_state_occupy_20261225T0746Z",
+      "axis": "receive_monotonic",
+      "observed_condition": "occupy",
+      "observed_at_y2": "pass",
+      "independent_calibration": "unverified_calibration_values",
+      "preflight": "unknown",
+      "prefix_repeatability": "unknown",
+      "frozen_ab_start": "unknown",
+      "contact_instrument": "unknown",
+      "gate1": "fail",
+      "gate2_reached": true,
+      "gate2": "unknown",
+      "dispatch": "skipped",
+      "executor_calls": 0
+    },
+    {
+      "cell_id": "depart/proceed",
+      "capture_id": "c_state_depart_holdout_20261225T0921Z",
+      "axis": "receive_monotonic",
+      "observed_condition": "depart",
+      "observed_at_y2": "pass",
+      "independent_calibration": "unverified_calibration_values",
+      "preflight": "pass",
+      "prefix_repeatability": "unknown",
+      "frozen_ab_start": "unknown",
+      "contact_instrument": "unknown",
+      "gate1": "fail",
+      "gate2_reached": true,
+      "gate2": "unknown",
+      "dispatch": "skipped",
+      "executor_calls": 0
+    },
+    {
+      "cell_id": "depart/slow_yield",
+      "capture_id": "c_state_depart_holdout_20261225T0921Z",
+      "axis": "receive_monotonic",
+      "observed_condition": "depart",
+      "observed_at_y2": "pass",
+      "independent_calibration": "unverified_calibration_values",
+      "preflight": "pass",
+      "prefix_repeatability": "unknown",
+      "frozen_ab_start": "unknown",
+      "contact_instrument": "unknown",
+      "gate1": "fail",
+      "gate2_reached": true,
+      "gate2": "unknown",
+      "dispatch": "skipped",
+      "executor_calls": 0
+    }
+  ],
+  "inputs_sha256": {
+    "v3_four_cell_trial_package_20261224/four_cell_manifest.json": "407c75edc2134cf604115bd713110f6155807436d19c511822a931d643a2a891",
+    "c_state_longwindow_20261225T0746Z/evidence/pre_collection_rules.json": "0fcb838ddefa26bfe10e24352c2bca5d7e61321bc86175a104b57d66b1f8f92a",
+    "c_state_calibration_20261224T123000Z/runs/c_state_dev_20261224T1515Z/raw_callbacks/realtime_callbacks.json": "e9f2f0c6675a7aa9628d6b590339d720417b62fd523aa7ecd07c1b1e3e7b2744",
+    "c_state_calibration_20261224T123000Z/runs/c_state_dev_20261224T1515Z/collection_meta.json": "9c78cb289103c55a94c90e230de3238e0ae9adbcdf83afc19cc749e08923350d",
+    "dual_innovation_offline_20261224T111300Z/c_state.py": "c8286a80773d5cef8193939aae77ed9d1648c4e18697038f041c2abf14789f7c",
+    "dual_innovation_offline_20261224T111300Z/replay.py": "aef12db41c358da2c2dbd698483dfcd16852d553158f9e6c6445faf93530bc57",
+    "c_state_longwindow_20261225T0746Z/continuous_event_audit/audit.py": "9048bde7b3b5a25a4f5f950523ab52e61dbc615150bcd6ad5b8c16c2fd2ce92f",
+    "paired_frozen_three_template_20261221_192000/gated_paired_runner.py": "e6fc0f4fc130b932da4fa6dede1defe8bc6b7b5429b67a615a2727721b6a35d5",
+    "c_state_longwindow_20261225T0746Z/runs/c_state_occupy_20261225T0746Z/raw_callbacks/realtime_callbacks.json": "08aa34f52f9df3a0a28924e6f8cf3ff8664255273b6ce6a06a620eb5fbcff144",
+    "c_state_longwindow_20261225T0746Z/runs/c_state_occupy_20261225T0746Z/collection_meta.json": "839d8231115ee34dd7427b2af655fd3f4a1f04754a5a8910d3ef159e13717e88",
+    "c_state_longwindow_20261225T0746Z/preflight/preflight_report.json": "bd88134e7249296743e02f36125695cd552127202c92f374066b8280e2e4b432",
+    "c_state_depart_holdout_20261225T0921Z/runs/c_state_depart_holdout_20261225T0921Z/raw_callbacks/realtime_callbacks.json": "58f1ff5af11b19d9ee7685846579d6c9a4b3c0d4bb02d788fe28a27adc9830ac",
+    "c_state_depart_holdout_20261225T0921Z/runs/c_state_depart_holdout_20261225T0921Z/collection_meta.json": "d8fd250f29ae249f1e2de98d3bee0cee2b3d377e6b0327cae698fa71ff9621e6",
+    "c_state_depart_holdout_20261225T0921Z/preflight/preflight_report.json": "a22d5ceeb4098f0ff9b0a0294f6eed40ce087781bca8a0d6af562cec4070bb75"
+  },
+  "offline_executor_calls": 0,
+  "formal_samples_added": 0
+}

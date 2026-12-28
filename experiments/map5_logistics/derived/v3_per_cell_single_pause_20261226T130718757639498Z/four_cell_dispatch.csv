@@ -1,0 +1,5 @@
+cell,run_id,dispatch,formal_calls,sim_duration_s,termination_reason,contact_coverage,evidence_path
+occupy/proceed,occupy_prefix_batch_001,completed,1,1.9,target_pair_bumper_safety_stop,full,attempts/occupy_proceed/occupy/proceed
+occupy/slow_yield,occupy_prefix_batch_001,completed,1,15.6,branch_limit_reached,full,attempts/occupy_slow_yield/occupy/slow_yield
+depart/proceed,depart_prefix_batch_001,completed,1,2.0,target_pair_bumper_safety_stop,full,attempts/depart_proceed/depart/proceed
+depart/slow_yield,depart_prefix_batch_001,completed,1,2.0,target_pair_bumper_safety_stop,full,attempts/depart_slow_yield/depart/slow_yield

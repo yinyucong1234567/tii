@@ -1,0 +1,37 @@
+{
+  "status": "preflight_passed",
+  "crossing": null,
+  "cutoff": null,
+  "last_eligible_scan": null,
+  "last_scan": {
+    "seq": 6,
+    "stamp": {
+      "sec": 270,
+      "nanosec": 753000000
+    },
+    "recv_monotonic": 1419609.820984268,
+    "tf_ok": true,
+    "valid": true
+  },
+  "scans": 6,
+  "prefix_frames": 0,
+  "first_degraded_prefix_seq": null,
+  "bumper_counts": {
+    "tb3_0": 125,
+    "tb3_1": 126,
+    "tb3_2": 125
+  },
+  "models_seen": [
+    "tb3_0",
+    "tb3_1",
+    "tb3_2"
+  ],
+  "odom_counts": {
+    "tb3_0": 37,
+    "tb3_1": 37,
+    "tb3_2": 37
+  },
+  "nonzero_commands": 0,
+  "formal_template_calls": 0,
+  "autonomous_selection": "not_executed"
+}

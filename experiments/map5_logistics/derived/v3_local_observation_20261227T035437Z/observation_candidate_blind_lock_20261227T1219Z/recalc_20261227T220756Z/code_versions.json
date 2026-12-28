@@ -1,0 +1,9 @@
+{
+  "live_prefix.py": "424066806800162db88c085804f2c28a858f41df2ef1b37a5fb08ce02ab3c79f",
+  "v3_core.py": "0cb7f9b4f56b15af38fa1d81d4129f2efcaa7a504cb49ab3b8263a8fa95a24ed",
+  "prereg_config.json": "acc6ef5a6795d4ecb44695572a861af62db05a955e30f50df9d638629dbd87a5",
+  "lidar_collector.py": "b7d2890c41550bb7a5178798f6cd7dfc2972f1a4e24f8db3b6c448577e44ba1c",
+  "lidar_scorer_fixed.py": "10d05c20d245f5a0d2a1d2f685df7ce29537197cf65fa23a836bdcc39f6ec430",
+  "candidate_observer.py": "dd5d71c278d0b34aaab420a0661dac63ef23397990e0f92369659a7ef41b825c",
+  "score_pair_candidate.py": "01384203096af578dd97207a8ba5659a2721129f89cc35bbacf0805dc46e4440"
+}

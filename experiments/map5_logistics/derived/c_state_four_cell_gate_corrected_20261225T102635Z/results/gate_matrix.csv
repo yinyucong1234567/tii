@@ -1,0 +1,5 @@
+cell_id,capture_id,axis,observed_condition,observed_at_y2,independent_calibration,preflight,prefix_repeatability,frozen_ab_start,contact_instrument,gate1,gate2_reached,gate2,dispatch,executor_calls
+occupy/proceed,c_state_occupy_20261225T0746Z,receive_monotonic,occupy,pass,unverified_calibration_values,unknown,unknown,unknown,unknown,fail,True,unknown,skipped,0
+occupy/slow_yield,c_state_occupy_20261225T0746Z,receive_monotonic,occupy,pass,unverified_calibration_values,unknown,unknown,unknown,unknown,fail,True,unknown,skipped,0
+depart/proceed,c_state_depart_holdout_20261225T0921Z,receive_monotonic,depart,pass,unverified_calibration_values,pass,unknown,unknown,unknown,fail,True,unknown,skipped,0
+depart/slow_yield,c_state_depart_holdout_20261225T0921Z,receive_monotonic,depart,pass,unverified_calibration_values,pass,unknown,unknown,unknown,fail,True,unknown,skipped,0

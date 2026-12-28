@@ -1,0 +1,13 @@
+{
+  "output": "indistinguishable",
+  "rejection_reason": "multiple_exit_relevant",
+  "raw_output": "indistinguishable",
+  "candidate_id": 2,
+  "trend": "indistinguishable",
+  "reasons": [
+    "exit_occupy 100%",
+    "departing"
+  ],
+  "n_frames_used": 72,
+  "accepted_track": null
+}

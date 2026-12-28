@@ -1,0 +1,229 @@
+{
+  "pair": [
+    "A",
+    "C"
+  ],
+  "expected": {
+    "A": {
+      "name": "tb3_0",
+      "pose": {
+        "position": {
+          "x": -0.55,
+          "y": 0.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": "world"
+    },
+    "C": {
+      "name": "tb3_1",
+      "pose": {
+        "position": {
+          "x": -0.3,
+          "y": 0.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "w": 6.123233995736766e-17
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": "world"
+    },
+    "B": {
+      "name": "tb3_2",
+      "pose": {
+        "position": {
+          "x": 0.0,
+          "y": 5.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": "world"
+    }
+  },
+  "set_success": {
+    "A": true,
+    "C": true,
+    "B": true
+  },
+  "actual": {
+    "A": {
+      "name": "",
+      "pose": {
+        "position": {
+          "x": -0.55,
+          "y": 0.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": ""
+    },
+    "B": {
+      "name": "",
+      "pose": {
+        "position": {
+          "x": 0.0,
+          "y": 5.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": ""
+    },
+    "C": {
+      "name": "",
+      "pose": {
+        "position": {
+          "x": -0.3,
+          "y": 0.0,
+          "z": 0.01
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0,
+          "w": 6.123233995736766e-17
+        }
+      },
+      "twist": {
+        "linear": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "angular": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "reference_frame": ""
+    }
+  },
+  "stamps": {
+    "A": 9101000000,
+    "B": 9101000000,
+    "C": 9101000000
+  },
+  "tolerances": {
+    "position_m": 0.05,
+    "yaw_rad": 0.05,
+    "linear_speed_mps": 0.02,
+    "angular_speed_radps": 0.02
+  },
+  "status": "verified",
+  "paused_ns": 1331121566167103,
+  "errors": {
+    "A": {
+      "yaw_rad": 0.0,
+      "position_m": 0.0,
+      "linear_speed_mps": 0.0,
+      "angular_speed_radps": 0.0
+    },
+    "B": {
+      "yaw_rad": 0.0,
+      "position_m": 0.0,
+      "linear_speed_mps": 0.0,
+      "angular_speed_radps": 0.0
+    },
+    "C": {
+      "yaw_rad": 0.0,
+      "position_m": 0.0,
+      "linear_speed_mps": 0.0,
+      "angular_speed_radps": 0.0
+    }
+  },
+  "checked_ns": 1331121567768521,
+  "first_published": [
+    0.02,
+    0.0
+  ],
+  "command_observed_ns": 1331121569773027,
+  "resumed_ns": 1331121570095017
+}

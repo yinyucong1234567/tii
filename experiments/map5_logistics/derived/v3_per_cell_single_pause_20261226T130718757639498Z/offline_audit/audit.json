@@ -1,0 +1,820 @@
+{
+  "batch": "v3_per_cell_single_pause_20261226T130718757639498Z",
+  "counts": {
+    "registered": 4,
+    "instances": 4,
+    "gate2_pass": 4,
+    "formal_entries": 4,
+    "completed": 4,
+    "cleanup_verified": 4,
+    "directional_preferences": 0,
+    "engineering_pair_probes": 12,
+    "pairs_identified": 12
+  },
+  "cells": [
+    {
+      "cell": "occupy/proceed",
+      "condition": "occupy",
+      "template": "proceed",
+      "snapshot_sha256": "8739dec6ad126339dbeeede21cb57109b1b492951dee6dd9c4e1ac795815c8e3",
+      "gate1": "pass",
+      "gate2": "pass",
+      "dispatch": "completed",
+      "formal_calls": 1,
+      "completed": 1,
+      "evidence_path": "attempts/occupy_proceed/occupy/proceed",
+      "gate2_pairs": {
+        "AB": true,
+        "AC": true,
+        "BC": true
+      },
+      "gate2_streams": {
+        "tb3_0": true,
+        "tb3_2": true,
+        "tb3_1": true
+      },
+      "failed_probes": {},
+      "gz_pid": 139641,
+      "cleanup_verified": true,
+      "reason": "target_pair_bumper_safety_stop",
+      "duration_s": 1.9,
+      "restore_pass": true,
+      "strict_ab_clearance": false,
+      "first_collision_names": [
+        [
+          "tb3_0::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ]
+      ],
+      "branch_start_sim_ns": 28913000000,
+      "branch_end_sim_ns": 30813000000,
+      "conflict_intervals": {
+        "A": [
+          {
+            "enter_ns": 28913000000,
+            "exit_ns": null
+          }
+        ],
+        "B": [
+          {
+            "enter_ns": 28913000000,
+            "exit_ns": null
+          }
+        ],
+        "C": []
+      },
+      "contact_coverage": "full",
+      "first_bumper_s": 1.886,
+      "collision_names": [
+        [
+          "tb3_0::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ]
+      ],
+      "nonempty_messages": 3,
+      "first_step_bumper_counts": {
+        "tb3_0": 10,
+        "tb3_2": 10,
+        "tb3_1": 10
+      },
+      "first_step_nonempty": 0,
+      "first_step_contact_ms": null,
+      "first_step_collision_names": [],
+      "first_step_reference": "step_end",
+      "first_step_nearest_world": {
+        "A": {
+          "x": 6.890796888335023e-05,
+          "y": -0.4872088580973631,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        },
+        "B": {
+          "x": -0.49218084150503966,
+          "y": -8.066896797816341e-05,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        },
+        "C": {
+          "x": -4.699986375791655e-05,
+          "y": 1.9740042643002746,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        }
+      },
+      "first_step_pair_distances_m": {},
+      "first_step_interior_truth": {
+        "A": 19,
+        "B": 19,
+        "C": 19
+      },
+      "first_step_published_twist": {
+        "A": [
+          0.22,
+          6.09591045765967e-05
+        ],
+        "B": [
+          0.22,
+          7.354201384845993e-05
+        ],
+        "C": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_gate2_pair": [
+        "B",
+        "C"
+      ],
+      "last_gate2_contact_sim_ns": 26794000000,
+      "last_gate2_contact_recv_ns": 1330938450748654,
+      "last_gate2_to_branch_ms": 2119.0,
+      "first_step_repeats_gate2_pair": null,
+      "first_step_repeats_gate2_names": null,
+      "placement_checks_passed": 3,
+      "first100_robot_pairs": [],
+      "last_probe_pair": "B-C",
+      "first100_has_last_probe_pair": false,
+      "first_bumper_pairs": [
+        "A-B"
+      ]
+    },
+    {
+      "cell": "occupy/slow_yield",
+      "condition": "occupy",
+      "template": "slow_yield",
+      "snapshot_sha256": "8739dec6ad126339dbeeede21cb57109b1b492951dee6dd9c4e1ac795815c8e3",
+      "gate1": "pass",
+      "gate2": "pass",
+      "dispatch": "completed",
+      "formal_calls": 1,
+      "completed": 1,
+      "evidence_path": "attempts/occupy_slow_yield/occupy/slow_yield",
+      "gate2_pairs": {
+        "AB": true,
+        "AC": true,
+        "BC": true
+      },
+      "gate2_streams": {
+        "tb3_0": true,
+        "tb3_2": true,
+        "tb3_1": true
+      },
+      "failed_probes": {},
+      "gz_pid": 140381,
+      "cleanup_verified": true,
+      "reason": "branch_limit_reached",
+      "duration_s": 15.6,
+      "restore_pass": true,
+      "strict_ab_clearance": true,
+      "first_collision_names": [],
+      "branch_start_sim_ns": 28913000000,
+      "branch_end_sim_ns": 44513000000,
+      "conflict_intervals": {
+        "A": [
+          {
+            "enter_ns": 28913000000,
+            "exit_ns": 42613000000
+          }
+        ],
+        "B": [
+          {
+            "enter_ns": 28913000000,
+            "exit_ns": 35913000000
+          }
+        ],
+        "C": []
+      },
+      "contact_coverage": "full",
+      "first_bumper_s": null,
+      "collision_names": [],
+      "nonempty_messages": 0,
+      "first_step_bumper_counts": {
+        "tb3_0": 10,
+        "tb3_2": 10,
+        "tb3_1": 10
+      },
+      "first_step_nonempty": 0,
+      "first_step_contact_ms": null,
+      "first_step_collision_names": [],
+      "first_step_reference": "step_end",
+      "first_step_nearest_world": {
+        "A": {
+          "x": 6.8916453279916e-05,
+          "y": -0.4872071074669963,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        },
+        "B": {
+          "x": -0.49238435429280114,
+          "y": -8.067941828378702e-05,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        },
+        "C": {
+          "x": -4.700160966601614e-05,
+          "y": 1.974004263217423,
+          "sim_ns": 29013000000,
+          "offset_ms": 0.0
+        }
+      },
+      "first_step_pair_distances_m": {},
+      "first_step_interior_truth": {
+        "A": 20,
+        "B": 20,
+        "C": 20
+      },
+      "first_step_published_twist": {
+        "A": [
+          0.11,
+          6.09591045765967e-05
+        ],
+        "B": [
+          0.22,
+          7.354201384845993e-05
+        ],
+        "C": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_gate2_pair": [
+        "B",
+        "C"
+      ],
+      "last_gate2_contact_sim_ns": 26799000000,
+      "last_gate2_contact_recv_ns": 1330986760568256,
+      "last_gate2_to_branch_ms": 2114.0,
+      "first_step_repeats_gate2_pair": null,
+      "first_step_repeats_gate2_names": null,
+      "placement_checks_passed": 3,
+      "first100_robot_pairs": [],
+      "last_probe_pair": "B-C",
+      "first100_has_last_probe_pair": false,
+      "first_bumper_pairs": []
+    },
+    {
+      "cell": "depart/proceed",
+      "condition": "depart",
+      "template": "proceed",
+      "snapshot_sha256": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+      "gate1": "pass",
+      "gate2": "pass",
+      "dispatch": "completed",
+      "formal_calls": 1,
+      "completed": 1,
+      "evidence_path": "attempts/depart_proceed/depart/proceed",
+      "gate2_pairs": {
+        "AB": true,
+        "AC": true,
+        "BC": true
+      },
+      "gate2_streams": {
+        "tb3_0": true,
+        "tb3_2": true,
+        "tb3_1": true
+      },
+      "failed_probes": {},
+      "gz_pid": 144469,
+      "cleanup_verified": true,
+      "reason": "target_pair_bumper_safety_stop",
+      "duration_s": 2.0,
+      "restore_pass": true,
+      "strict_ab_clearance": false,
+      "first_collision_names": [
+        [
+          "tb3_0::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ],
+        [
+          "tb3_0::wheel_left_link::wheel_left_collision",
+          "tb3_2::base_link::base_collision"
+        ]
+      ],
+      "branch_start_sim_ns": 28910000000,
+      "branch_end_sim_ns": 30910000000,
+      "conflict_intervals": {
+        "A": [
+          {
+            "enter_ns": 28910000000,
+            "exit_ns": null
+          }
+        ],
+        "B": [
+          {
+            "enter_ns": 28910000000,
+            "exit_ns": null
+          }
+        ],
+        "C": [
+          {
+            "enter_ns": 28910000000,
+            "exit_ns": null
+          }
+        ]
+      },
+      "contact_coverage": "full",
+      "first_bumper_s": 1.926,
+      "collision_names": [
+        [
+          "tb3_0::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ],
+        [
+          "tb3_0::wheel_left_link::wheel_left_collision",
+          "tb3_2::base_link::base_collision"
+        ],
+        [
+          "tb3_1::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ],
+        [
+          "tb3_1::wheel_right_link::wheel_right_collision",
+          "tb3_2::base_link::base_collision"
+        ]
+      ],
+      "nonempty_messages": 14,
+      "first_step_bumper_counts": {
+        "tb3_0": 10,
+        "tb3_2": 10,
+        "tb3_1": 10
+      },
+      "first_step_nonempty": 0,
+      "first_step_contact_ms": null,
+      "first_step_collision_names": [],
+      "first_step_reference": "step_end",
+      "first_step_nearest_world": {
+        "A": {
+          "x": 6.87475119905085e-05,
+          "y": -0.49371744236000237,
+          "sim_ns": 29010000000,
+          "offset_ms": 0.0
+        },
+        "B": {
+          "x": -0.4989028146871828,
+          "y": -8.049618438560877e-05,
+          "sim_ns": 29010000000,
+          "offset_ms": 0.0
+        },
+        "C": {
+          "x": -9.091540793367856e-05,
+          "y": 0.5002072272918708,
+          "sim_ns": 29010000000,
+          "offset_ms": 0.0
+        }
+      },
+      "first_step_pair_distances_m": {},
+      "first_step_interior_truth": {
+        "A": 20,
+        "B": 20,
+        "C": 20
+      },
+      "first_step_published_twist": {
+        "A": [
+          0.22,
+          6.0860919816718706e-05
+        ],
+        "B": [
+          0.22,
+          7.339994981325759e-05
+        ],
+        "C": [
+          0.22,
+          8.54459787102968e-05
+        ]
+      },
+      "last_gate2_pair": [
+        "B",
+        "C"
+      ],
+      "last_gate2_contact_sim_ns": 26796000000,
+      "last_gate2_contact_recv_ns": 1331090789830352,
+      "last_gate2_to_branch_ms": 2114.0,
+      "first_step_repeats_gate2_pair": null,
+      "first_step_repeats_gate2_names": null,
+      "placement_checks_passed": 3,
+      "first100_robot_pairs": [],
+      "last_probe_pair": "B-C",
+      "first100_has_last_probe_pair": false,
+      "first_bumper_pairs": [
+        "A-B"
+      ]
+    },
+    {
+      "cell": "depart/slow_yield",
+      "condition": "depart",
+      "template": "slow_yield",
+      "snapshot_sha256": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+      "gate1": "pass",
+      "gate2": "pass",
+      "dispatch": "completed",
+      "formal_calls": 1,
+      "completed": 1,
+      "evidence_path": "attempts/depart_slow_yield/depart/slow_yield",
+      "gate2_pairs": {
+        "AB": true,
+        "AC": true,
+        "BC": true
+      },
+      "gate2_streams": {
+        "tb3_0": true,
+        "tb3_2": true,
+        "tb3_1": true
+      },
+      "failed_probes": {},
+      "gz_pid": 145241,
+      "cleanup_verified": true,
+      "reason": "target_pair_bumper_safety_stop",
+      "duration_s": 2.0,
+      "restore_pass": true,
+      "strict_ab_clearance": false,
+      "first_collision_names": [
+        [
+          "tb3_1::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ]
+      ],
+      "branch_start_sim_ns": 28609000000,
+      "branch_end_sim_ns": 30609000000,
+      "conflict_intervals": {
+        "A": [
+          {
+            "enter_ns": 28609000000,
+            "exit_ns": null
+          }
+        ],
+        "B": [
+          {
+            "enter_ns": 28609000000,
+            "exit_ns": null
+          }
+        ],
+        "C": [
+          {
+            "enter_ns": 28609000000,
+            "exit_ns": null
+          }
+        ]
+      },
+      "contact_coverage": "full",
+      "first_bumper_s": 1.939,
+      "collision_names": [
+        [
+          "tb3_1::base_link::base_collision",
+          "tb3_2::base_link::base_collision"
+        ],
+        [
+          "tb3_1::base_link::base_collision",
+          "tb3_2::wheel_left_link::wheel_left_collision"
+        ]
+      ],
+      "nonempty_messages": 13,
+      "first_step_bumper_counts": {
+        "tb3_0": 10,
+        "tb3_2": 10,
+        "tb3_1": 10
+      },
+      "first_step_nonempty": 0,
+      "first_step_contact_ms": null,
+      "first_step_collision_names": [],
+      "first_step_reference": "step_end",
+      "first_step_nearest_world": {
+        "A": {
+          "x": 6.885441810382827e-05,
+          "y": -0.49590949050302446,
+          "sim_ns": 28709000000,
+          "offset_ms": 0.0
+        },
+        "B": {
+          "x": -0.49859240168785735,
+          "y": -8.050482841058488e-05,
+          "sim_ns": 28709000000,
+          "offset_ms": 0.0
+        },
+        "C": {
+          "x": -9.09855722195053e-05,
+          "y": 0.5023661362492463,
+          "sim_ns": 28709000000,
+          "offset_ms": 0.0
+        }
+      },
+      "first_step_pair_distances_m": {},
+      "first_step_interior_truth": {
+        "A": 11,
+        "B": 11,
+        "C": 11
+      },
+      "first_step_published_twist": {
+        "A": [
+          0.11,
+          6.0860919816718706e-05
+        ],
+        "B": [
+          0.22,
+          7.339994981325759e-05
+        ],
+        "C": [
+          0.22,
+          8.54459787102968e-05
+        ]
+      },
+      "last_gate2_pair": [
+        "B",
+        "C"
+      ],
+      "last_gate2_contact_sim_ns": 26482000000,
+      "last_gate2_contact_recv_ns": 1331138965562242,
+      "last_gate2_to_branch_ms": 2127.0,
+      "first_step_repeats_gate2_pair": null,
+      "first_step_repeats_gate2_names": null,
+      "placement_checks_passed": 3,
+      "first100_robot_pairs": [],
+      "last_probe_pair": "B-C",
+      "first100_has_last_probe_pair": false,
+      "first_bumper_pairs": [
+        "B-C"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "condition": "occupy",
+      "shared_start": true,
+      "missing_templates": [],
+      "proceed_strict": false,
+      "slow_yield_strict": true,
+      "scorer_verdict": "decided",
+      "label": "undecidable",
+      "winner": "",
+      "reason": "no_strict_clearance"
+    },
+    {
+      "condition": "depart",
+      "shared_start": true,
+      "missing_templates": [],
+      "proceed_strict": false,
+      "slow_yield_strict": false,
+      "scorer_verdict": "undecidable",
+      "label": "undecidable",
+      "winner": "",
+      "reason": "no_strict_clearance"
+    }
+  ],
+  "historical_counts": {
+    "prior_v3_real_entries": 8,
+    "previous_engineering_entries": 3,
+    "previous_independent_per_cell_entries": 1,
+    "prior_gate2_engineering_probes": 12
+  },
+  "a_local_identification": "unknown",
+  "source_hashes": {
+    "isolated_report.py": "41c3d1a47bacb5d70e3d6691293475bab219f3ddabafbe535023edd8d49f4a9a",
+    "paired_template_scorer.py": "16a5eac219ad8bd083327d3cab8cb6d8e8e48ea0431b04462cb5f51e24e8f93c",
+    "credit_label_constructor.py": "ee82a357d74c717677e18d08b1a6a0508882086715638853a36a1427b4d60b41",
+    "formal_report.py": "5208dfe83b289f130c66f9bb8fc5db853c68bdb1dee5255a13c9901e642125e3"
+  },
+  "placements": [
+    {
+      "cell": "occupy/proceed",
+      "pair": "AB",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AB.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 508000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 0,
+      "first100_pairs": [],
+      "first100_previous_pair": null,
+      "first100_first_ms": null,
+      "first_identified_target_s": 8.646
+    },
+    {
+      "cell": "occupy/proceed",
+      "pair": "AC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 9201000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-B"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 3.0,
+      "first_identified_target_s": 8.613
+    },
+    {
+      "cell": "occupy/proceed",
+      "pair": "BC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_BC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 18003000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-C"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 1.0,
+      "first_identified_target_s": 8.601
+    },
+    {
+      "cell": "occupy/slow_yield",
+      "pair": "AB",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AB.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 509000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 0,
+      "first100_pairs": [],
+      "first100_previous_pair": null,
+      "first100_first_ms": null,
+      "first_identified_target_s": 8.646
+    },
+    {
+      "cell": "occupy/slow_yield",
+      "pair": "AC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 9202000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-B"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 3.0,
+      "first_identified_target_s": 8.617
+    },
+    {
+      "cell": "occupy/slow_yield",
+      "pair": "BC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_BC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 18002000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-C"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 7.0,
+      "first_identified_target_s": 8.604
+    },
+    {
+      "cell": "depart/proceed",
+      "pair": "AB",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AB.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 598000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 0,
+      "first100_pairs": [],
+      "first100_previous_pair": null,
+      "first100_first_ms": null,
+      "first_identified_target_s": 8.648
+    },
+    {
+      "cell": "depart/proceed",
+      "pair": "AC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 9301000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-B"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 5.0,
+      "first_identified_target_s": 8.615
+    },
+    {
+      "cell": "depart/proceed",
+      "pair": "BC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_BC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 18002000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 0,
+      "first100_pairs": [],
+      "first100_previous_pair": false,
+      "first100_first_ms": null,
+      "first_identified_target_s": 8.624
+    },
+    {
+      "cell": "depart/slow_yield",
+      "pair": "AB",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AB.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 423000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 0,
+      "first100_pairs": [],
+      "first100_previous_pair": null,
+      "first100_first_ms": null,
+      "first_identified_target_s": 8.644
+    },
+    {
+      "cell": "depart/slow_yield",
+      "pair": "AC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_AC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 9101000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-B"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 6.0,
+      "first_identified_target_s": 8.611
+    },
+    {
+      "cell": "depart/slow_yield",
+      "pair": "BC",
+      "setup": "verified",
+      "probe_pass": true,
+      "source": "placement_BC.json",
+      "reason": "identified_target_pair_contact",
+      "sim_start_ns": 17803000000,
+      "max_position_error_m": 0.0,
+      "max_attitude_error_rad": 0.0,
+      "max_linear_error_mps": 0.0,
+      "max_angular_error_radps": 0.0,
+      "first100_messages": 30,
+      "first100_nonempty": 2,
+      "first100_pairs": [
+        "A-C"
+      ],
+      "first100_previous_pair": true,
+      "first100_first_ms": 4.0,
+      "first_identified_target_s": 8.619
+    }
+  ],
+  "gate2_version": "v3_gate2_single_pause_1"
+}

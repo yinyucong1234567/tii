@@ -1,0 +1,2 @@
+cell,run_id,dispatch,formal_calls,sim_duration_s,termination_reason,contact_coverage,evidence_path
+occupy/proceed,occupy_prefix_batch_001,completed,1,1.9,target_pair_bumper_safety_stop,full,occupy/proceed

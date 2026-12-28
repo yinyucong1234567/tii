@@ -1,0 +1,30 @@
+=== 清理回执：observation_candidate_blind_lock_20261227T1219Z ===
+清理时间：$(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+1. Gazebo 实例
+   - PID 153949 (gzserver, domain 213, port 11893) 已 kill -9
+   - PID 153932 (bash wrapper) 已 kill -9
+   - 6 个残留 bash wrapper (130241, 152139, 153187, 153268, 153620, 153708) 已 kill -9
+   - 端口 11893：TIME_WAIT 状态，无监听进程
+   - domain 213 残留进程：0
+
+2. 原始数据完整性确认
+   - O1 原始回调：frames.jsonl (72 帧), model_states.jsonl, odometry, scans, clock, bumper, commands, events
+   - D1 原始回调：frames.jsonl (70 帧), model_states.jsonl, odometry, scans, clock, bumper, commands, events
+   - O1 最终零速命令：已记录在 commands.jsonl
+   - D1 最终零速命令：已记录在 commands.jsonl
+
+3. 四份盲输出
+   - scored/o1/baseline_native.json (indistinguishable, active_rejection)
+   - scored/o1/candidate_native.json (occupy, track 11)
+   - scored/d1/baseline_native.json (indistinguishable, active_rejection)
+   - scored/d1/candidate_native.json (depart, track 9)
+
+4. 配对锁
+   - scored/paired_blind_lock.json 已写入，包含四份输出哈希 + 锁定事件
+
+5. T06 保护
+   - domain 212 / port 11892 全程未触碰
+
+6. 其他批次进程
+   - 保留（未清理）

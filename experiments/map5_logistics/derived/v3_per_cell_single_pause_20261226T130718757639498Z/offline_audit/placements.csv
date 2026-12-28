@@ -1,0 +1,13 @@
+cell,pair,setup,probe_pass,source,reason,sim_start_ns,max_position_error_m,max_attitude_error_rad,max_linear_error_mps,max_angular_error_radps,first100_messages,first100_nonempty,first100_pairs,first100_previous_pair,first100_first_ms,first_identified_target_s
+occupy/proceed,AB,verified,True,placement_AB.json,identified_target_pair_contact,508000000,0.0,0.0,0.0,0.0,30,0,[],,,8.646
+occupy/proceed,AC,verified,True,placement_AC.json,identified_target_pair_contact,9201000000,0.0,0.0,0.0,0.0,30,2,"[""A-B""]",True,3.0,8.613
+occupy/proceed,BC,verified,True,placement_BC.json,identified_target_pair_contact,18003000000,0.0,0.0,0.0,0.0,30,2,"[""A-C""]",True,1.0,8.601
+occupy/slow_yield,AB,verified,True,placement_AB.json,identified_target_pair_contact,509000000,0.0,0.0,0.0,0.0,30,0,[],,,8.646
+occupy/slow_yield,AC,verified,True,placement_AC.json,identified_target_pair_contact,9202000000,0.0,0.0,0.0,0.0,30,2,"[""A-B""]",True,3.0,8.617
+occupy/slow_yield,BC,verified,True,placement_BC.json,identified_target_pair_contact,18002000000,0.0,0.0,0.0,0.0,30,2,"[""A-C""]",True,7.0,8.604
+depart/proceed,AB,verified,True,placement_AB.json,identified_target_pair_contact,598000000,0.0,0.0,0.0,0.0,30,0,[],,,8.648
+depart/proceed,AC,verified,True,placement_AC.json,identified_target_pair_contact,9301000000,0.0,0.0,0.0,0.0,30,2,"[""A-B""]",True,5.0,8.615
+depart/proceed,BC,verified,True,placement_BC.json,identified_target_pair_contact,18002000000,0.0,0.0,0.0,0.0,30,0,[],False,,8.624
+depart/slow_yield,AB,verified,True,placement_AB.json,identified_target_pair_contact,423000000,0.0,0.0,0.0,0.0,30,0,[],,,8.644
+depart/slow_yield,AC,verified,True,placement_AC.json,identified_target_pair_contact,9101000000,0.0,0.0,0.0,0.0,30,2,"[""A-B""]",True,6.0,8.611
+depart/slow_yield,BC,verified,True,placement_BC.json,identified_target_pair_contact,17803000000,0.0,0.0,0.0,0.0,30,2,"[""A-C""]",True,4.0,8.619

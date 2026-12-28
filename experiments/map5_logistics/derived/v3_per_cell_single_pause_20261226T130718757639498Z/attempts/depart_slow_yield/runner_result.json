@@ -1,0 +1,17 @@
+{
+  "cells": [
+    {
+      "cell": "depart/slow_yield",
+      "run_id": "depart_prefix_batch_001",
+      "dispatch": "completed",
+      "formal_calls": 1,
+      "sim_duration_s": 2.0,
+      "termination_reason": "target_pair_bumper_safety_stop",
+      "contact_coverage": "full",
+      "evidence_path": "depart/slow_yield"
+    }
+  ],
+  "formal_calls": 1,
+  "completed": 1,
+  "a_local_identification": "unknown"
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "f29e2e4f-010a-40bc-8f71-82b9948c9fab",
+  "mode": "d1",
+  "source_type": "live_gazebo",
+  "ros_domain_id": 213,
+  "gazebo_master_uri": "http://127.0.0.1:11893",
+  "starts": {
+    "tb3_0": [
+      0.0,
+      -3.5,
+      1.5707963267948966
+    ],
+    "tb3_1": [
+      0.0,
+      3.5,
+      -1.5707963267948966
+    ],
+    "tb3_2": [
+      -3.5,
+      0.0,
+      0.0
+    ]
+  },
+  "freeze_y": -0.5,
+  "speed": 0.22,
+  "o1_stop_y": 2.05,
+  "timeout_s": 90.0,
+  "cutoff_rule": "first received A scan after adjacent A odometry crossing",
+  "sha256": {
+    "live_prefix.py": "424066806800162db88c085804f2c28a858f41df2ef1b37a5fb08ce02ab3c79f",
+    "v3_core.py": "0cb7f9b4f56b15af38fa1d81d4129f2efcaa7a504cb49ab3b8263a8fa95a24ed",
+    "prereg_config.json": "acc6ef5a6795d4ecb44695572a861af62db05a955e30f50df9d638629dbd87a5",
+    "lidar_collector.py": "b7d2890c41550bb7a5178798f6cd7dfc2972f1a4e24f8db3b6c448577e44ba1c",
+    "lidar_scorer_fixed.py": "10d05c20d245f5a0d2a1d2f685df7ce29537197cf65fa23a836bdcc39f6ec430"
+  }
+}

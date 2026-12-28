@@ -1,0 +1,14 @@
+{
+  "services": {
+    "set_entity_state": true,
+    "get_entity_state": true,
+    "pause_physics": true,
+    "unpause_physics": true
+  },
+  "sim_time_s": 0.4,
+  "odom_stamps_ns": {
+    "A": 418000000,
+    "B": 401000000,
+    "C": 421000000
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "ros2",
+    "node",
+    "list",
+    "--no-daemon",
+    "--all",
+    "--spin-time",
+    "2"
+  ],
+  "started_utc": "2026-12-26T13:12:36.609739+00:00",
+  "domain": "213",
+  "started_monotonic_ns": 1331109000957954,
+  "stdout": "/_ros2cli_145229\n",
+  "stderr": "",
+  "returncode": 0,
+  "timed_out": false,
+  "clear": true,
+  "probe_node": "/_ros2cli_145229",
+  "other_nodes": [],
+  "ended_monotonic_ns": 1331111250989563,
+  "port_11893_free": true
+}

@@ -1,0 +1,58 @@
+{
+  "cell": "depart/proceed",
+  "snapshot_sha256": "ebad8a4cd5a760ae5a2e57d18a90bbf8445c4c4c5fd726dfa4ea231cf0213cd9",
+  "termination_reason": "target_pair_bumper_safety_stop",
+  "sim_duration_s": 2.0,
+  "start_sim_ns": 28910000000,
+  "end_sim_ns": 30910000000,
+  "target_pairs": [
+    [
+      "tb3_0",
+      "tb3_2"
+    ],
+    [
+      "tb3_1",
+      "tb3_2"
+    ]
+  ],
+  "contact_streams": {
+    "tb3_0": {
+      "messages": 200,
+      "max_gap_ns": 10000000,
+      "met": true
+    },
+    "tb3_2": {
+      "messages": 200,
+      "max_gap_ns": 10000000,
+      "met": true
+    },
+    "tb3_1": {
+      "messages": 200,
+      "max_gap_ns": 10000000,
+      "met": true
+    }
+  },
+  "contact_coverage": "full",
+  "conflict_intervals": {
+    "A": [
+      {
+        "enter_ns": 28910000000,
+        "exit_ns": null
+      }
+    ],
+    "B": [
+      {
+        "enter_ns": 28910000000,
+        "exit_ns": null
+      }
+    ],
+    "C": [
+      {
+        "enter_ns": 28910000000,
+        "exit_ns": null
+      }
+    ]
+  },
+  "ab_strict_cleared_reentry_aware": false,
+  "a_local_identification": "unknown"
+}

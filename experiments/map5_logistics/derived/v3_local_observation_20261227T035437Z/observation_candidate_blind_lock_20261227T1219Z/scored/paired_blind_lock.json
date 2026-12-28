@@ -1,0 +1,45 @@
+{
+  "locked_at": "2026-12-27T14:03:20.535237+00:00",
+  "batch": "/workspace/TII-RADIUS/experiments/map5_logistics/derived/v3_local_observation_20261227T035437Z/observation_candidate_blind_lock_20261227T1219Z/scored",
+  "code_versions": {
+    "live_prefix.py": "424066806800162db88c085804f2c28a858f41df2ef1b37a5fb08ce02ab3c79f",
+    "v3_core.py": "0cb7f9b4f56b15af38fa1d81d4129f2efcaa7a504cb49ab3b8263a8fa95a24ed",
+    "prereg_config.json": "acc6ef5a6795d4ecb44695572a861af62db05a955e30f50df9d638629dbd87a5",
+    "lidar_collector.py": "b7d2890c41550bb7a5178798f6cd7dfc2972f1a4e24f8db3b6c448577e44ba1c",
+    "lidar_scorer_fixed.py": "10d05c20d245f5a0d2a1d2f685df7ce29537197cf65fa23a836bdcc39f6ec430",
+    "candidate_observer.py": "dd5d71c278d0b34aaab420a0661dac63ef23397990e0f92369659a7ef41b825c",
+    "score_pair_candidate.py": "01384203096af578dd97207a8ba5659a2721129f89cc35bbacf0805dc46e4440"
+  },
+  "o1": {
+    "input_run_id": "be09f26b-ebfb-4e59-a2a5-fb6ad4f7ee76",
+    "frames_sha256": "fd212351184efd2178157b9ca9dfd572e222194641d438b575439849bcfa291c",
+    "collection_sha256": "2dc85170229800f7fbb0b7fa08d0a45a7da887f794e3f1be8c79a68e722331c8",
+    "blind_file_sha256": "55df7d81c5631146da06850b4446cfa3138ce4aa82c188381e71afbe348e31d6",
+    "baseline_native_sha256": "b9b8b586df79fa63fccf11950ff766e25ab95d8aeac89ae9fd8cc6b0b219f2f8",
+    "cutoff_seq": 78,
+    "cutoff_mono": 1419632.829446422,
+    "n_frames_before": null,
+    "n_frames_after": null,
+    "candidate_native_sha256": "c1b87c443cb7611bf7b9acfbdbe1db01e082a37036ab35263c7b9142263e128f",
+    "candidate_status": "occupy",
+    "candidate_selected_track": 11,
+    "candidate_reason": "single_static_track_in_occupy_zone",
+    "candidate_competing_tracks": []
+  },
+  "d1": {
+    "input_run_id": "f29e2e4f-010a-40bc-8f71-82b9948c9fab",
+    "frames_sha256": "eb75147403be1b05fd696d674794d9e334cf0d35d534d18b2ab2a67d6538f12e",
+    "collection_sha256": "c47459123621ed509cc71b792e547cfaa3101de66c2c60ec5704c42221760be6",
+    "blind_file_sha256": "c14a1304074cc28532e35bf037f19b8a319210969b52c8296e10e14c4a467167",
+    "baseline_native_sha256": "758954e5bfce5228b0189334e666ea0f00effb3e149758c79786f115f2223206",
+    "cutoff_seq": 76,
+    "cutoff_mono": 1420546.574829715,
+    "n_frames_before": null,
+    "n_frames_after": null,
+    "candidate_native_sha256": "625ff81d00c0b89a180312633cf937b7864ce63bd33d7409d96f8f007b291d25",
+    "candidate_status": "depart",
+    "candidate_selected_track": 9,
+    "candidate_reason": "single_southbound_track_from_north",
+    "candidate_competing_tracks": []
+  }
+}
